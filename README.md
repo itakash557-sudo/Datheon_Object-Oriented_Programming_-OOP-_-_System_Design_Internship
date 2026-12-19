@@ -5,20 +5,26 @@ Each project is a single self-contained .java file with an interactive
 menu, user input, input validation, and demo data loaded at startup.
 No external libraries are required.
 Projects Overview
-+----+--------------------------------+------------------------------------------+
-| #  | Project                        | Main Concepts                            |
-+----+--------------------------------+------------------------------------------+
-| 1  | Banking Ledger Engine          | Abstraction, Inheritance,                |
-|    |                                | Encapsulation, Polymorphism              |
-| 2  | Notification Dispatch Engine   | SOLID Principles, Dependency             |
-|    |                                | Injection, Open/Closed Principle         |
-| 3  | Order Management Pipeline      | Singleton, Factory, Observer             |
-|    |                                | design patterns                          |
-| 4  | Smart Parking Lot              | Low-Level Design, Strategy pattern,      |
-|    |                                | allocation algorithm, UML, test cases    |
-+----+--------------------------------+------------------------------------------+
-Files: BankingLedgerEngine.java · NotificationEngine.java ·
-OrderPipeline.java · SmartParkingLot.java
+#
+Project
+Main Concepts
+File
+1
+Banking Ledger Engine
+Abstraction, Inheritance, Encapsulation, Polymorphism
+BankingLedgerEngine.java
+2
+Notification Dispatch Engine
+SOLID Principles, Dependency Injection, Open/Closed Principle
+NotificationEngine.java
+3
+Order Management Pipeline
+Singleton, Factory, Observer design patterns
+OrderPipeline.java
+4
+Smart Parking Lot
+Low-Level Design, Strategy pattern, allocation algorithm, UML, test cases
+SmartParkingLot.java
 Folder Structure
 Datheon_Object-Oriented_Programming/
 ├── README.md
